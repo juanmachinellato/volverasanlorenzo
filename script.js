@@ -5,7 +5,7 @@ window.addEventListener("scroll", () => {
     const top = el.getBoundingClientRect().top;
     const trigger = window.innerHeight - 100;
 
-    if(top < trigger){
+    if (top < trigger) {
       el.classList.add("show");
     }
   });
@@ -14,6 +14,14 @@ window.addEventListener("scroll", () => {
 const toggle = document.getElementById("menu-toggle");
 const nav = document.getElementById("nav");
 
-toggle.addEventListener("click", () => {
-  nav.classList.toggle("active");
-});
+if (toggle && nav) {
+  toggle.addEventListener("click", () => {
+    nav.classList.toggle("active");
+  });
+
+  document.querySelectorAll(".nav a").forEach(link => {
+    link.addEventListener("click", () => {
+      nav.classList.remove("active");
+    });
+  });
+}

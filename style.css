@@ -4,7 +4,7 @@ body{
   font-family:Arial;
   color:#fff;
   background:
-    radial-gradient(circle at top left, rgba(180,0,0,0.2), transparent 30%),
+    radial-gradient(circle at top left, rgba(179, 14, 14, 0.2), transparent 30%),
     radial-gradient(circle at bottom right, rgba(0,0,80,0.3), transparent 40%),
     #0d1321;
 }
@@ -171,9 +171,21 @@ body{
     grid-template-columns:1fr;
   }
 
+  .menu-toggle{
+    display:block;
+  }
+
   .nav{
+    position:absolute;
+    top:70px;
+    right:10px;
+    background:rgba(0,0,0,0.9);
+    flex-direction:column;
+    padding:15px;
+    border-radius:10px;
     display:none;
   }
+
 
 }
 
@@ -204,5 +216,5 @@ body{
   .nav.active{
     display:flex;
   }
-  
+
 }

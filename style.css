@@ -58,6 +58,8 @@ body{
 @media(max-width:768px){
   .hero-full{
     background-image:url("hero-francis.png");
+    background-size:cover;
+    background-position: center top;
   }
 }
 
@@ -173,4 +175,34 @@ body{
     display:none;
   }
 
+}
+
+.menu-toggle{
+  display:none;
+  font-size:28px;
+  cursor:pointer;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+
+  .menu-toggle{
+    display:block;
+  }
+
+  .nav{
+    position:absolute;
+    top:70px;
+    right:10px;
+    background:rgba(0,0,0,0.9);
+    flex-direction:column;
+    padding:15px;
+    border-radius:10px;
+    display:none;
+  }
+
+  .nav.active{
+    display:flex;
+  }
+  
 }

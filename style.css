@@ -1,0 +1,176 @@
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+  font-family:Arial;
+  color:#fff;
+  background:
+    radial-gradient(circle at top left, rgba(180,0,0,0.2), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(0,0,80,0.3), transparent 40%),
+    #0d1321;
+}
+
+.container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+}
+
+/* HEADER TRANSPARENTE */
+.header{
+  position:fixed;
+  width:100%;
+  top:0;
+  z-index:1000;
+  background:rgba(0,0,0,0.3);
+  backdrop-filter:blur(10px);
+}
+
+.header-content{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:10px 0;
+}
+
+.logo{
+  height:60px;
+}
+
+.nav{
+  display:flex;
+  gap:20px;
+}
+
+.nav a{
+  color:#ddd;
+}
+
+/* HERO */
+.hero-full{
+  height:100vh;
+  background-image:url("hero-francis2.png");
+  background-size:cover;
+  background-position:center;
+  position:relative;
+}
+
+/* MOBILE HERO */
+@media(max-width:768px){
+  .hero-full{
+    background-image:url("hero-francis.png");
+  }
+}
+
+.hero-overlay{
+  position:absolute;
+  width:100%;
+  height:100%;
+  background:linear-gradient(to bottom, rgba(0,0,0,0.2), rgba(0,0,0,0.7));
+}
+
+.hero-content{
+  position:absolute;
+  bottom:10%;
+  left:5%;
+}
+
+.hero-content h1{
+  font-size:70px;
+}
+
+.hero-content p{
+  font-size:20px;
+}
+
+/* SECTIONS */
+.section{
+  padding:100px 0;
+}
+
+.dark{
+  background:#111827;
+}
+
+/* TEAM */
+.team{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
+}
+
+.card{
+  background:#161f34;
+  padding:20px;
+  border-radius:10px;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
+}
+
+.box{
+  background:#161f34;
+  padding:20px;
+  border-radius:10px;
+}
+
+/* CONTACT */
+.contact{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.contact-item{
+  display:flex;
+  gap:10px;
+  background:#161f34;
+  padding:10px;
+  border-radius:8px;
+}
+
+.contact-item img{
+  width:20px;
+}
+
+/* FOOTER */
+.footer{
+  padding:20px;
+  text-align:center;
+}
+
+/* ANIMACIÓN SCROLL */
+.reveal{
+  opacity:0;
+  transform:translateY(40px);
+  transition:0.8s;
+}
+
+.reveal.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* MOBILE */
+@media(max-width:768px){
+
+  .hero-content h1{
+    font-size:40px;
+  }
+
+  .team{
+    grid-template-columns:1fr;
+  }
+
+  .grid{
+    grid-template-columns:1fr;
+  }
+
+  .nav{
+    display:none;
+  }
+
+}
